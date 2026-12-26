@@ -52,22 +52,22 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=-WFjs0AvSi4"><img src="https://i.ytimg.com/vi/-WFjs0AvSi4/hqdefault.jpg" alt="Cómo crear tu cuenta gratis en ChatGPT y Gemini" width="100%" /></a>
-      <br/><sub><b>Cómo crear tu cuenta gratis en ChatGPT y Gemini</b></sub>
+      <a href="https://www.youtube.com/watch?v=6oArWxatFOk"><img src="https://i.ytimg.com/vi/6oArWxatFOk/hqdefault.jpg" alt="Que datos de tus alumnos nunca pasar a la IA" width="100%" /></a>
+      <br/><sub><b>Que datos de tus alumnos nunca pasar a la IA</b></sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=dK11ewOaUWM"><img src="https://i.ytimg.com/vi/dK11ewOaUWM/hqdefault.jpg" alt="Cómo escribir buenos prompts para docentes: la fórmula de 3 partes" width="100%" /></a>
-      <br/><sub><b>Cómo escribir buenos prompts para docentes: la fórmula de 3 partes</b></sub>
+      <a href="https://www.youtube.com/watch?v=-WFjs0AvSi4"><img src="https://i.ytimg.com/vi/-WFjs0AvSi4/hqdefault.jpg" alt="Cómo crear tu cuenta gratis en ChatGPT y Gemini" width="100%" /></a>
+      <br/><sub><b>Cómo crear tu cuenta gratis en ChatGPT y Gemini</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=0oKfQ7Llk10"><img src="https://i.ytimg.com/vi/0oKfQ7Llk10/hqdefault.jpg" alt="Cómo usar la IA como profesor: 5 usos reales para ahorrar tiempo" width="100%" /></a>
-      <br/><sub><b>Cómo usar la IA como profesor: 5 usos reales para ahorrar tiempo</b></sub>
+      <a href="https://www.youtube.com/watch?v=dK11ewOaUWM"><img src="https://i.ytimg.com/vi/dK11ewOaUWM/hqdefault.jpg" alt="Cómo escribir buenos prompts para docentes: la fórmula de 3 partes" width="100%" /></a>
+      <br/><sub><b>Cómo escribir buenos prompts para docentes: la fórmula de 3 partes</b></sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=vDxDG8RqUCQ"><img src="https://i.ytimg.com/vi/vDxDG8RqUCQ/hqdefault.jpg" alt="14 - TileMapLayer en Godot 4: crea niveles con TileSet, colisiones y terrenos" width="100%" /></a>
-      <br/><sub><b>14 - TileMapLayer en Godot 4: crea niveles con TileSet, colisiones y terrenos</b></sub>
+      <a href="https://www.youtube.com/watch?v=0oKfQ7Llk10"><img src="https://i.ytimg.com/vi/0oKfQ7Llk10/hqdefault.jpg" alt="Cómo usar la IA como profesor: 5 usos reales para ahorrar tiempo" width="100%" /></a>
+      <br/><sub><b>Cómo usar la IA como profesor: 5 usos reales para ahorrar tiempo</b></sub>
     </td>
   </tr>
 </table>
